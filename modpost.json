@@ -1,0 +1,11 @@
+{
+  "version": 1,
+  "articlesDir": "src/content/blog",
+  "redirectsFile": "src/data/blog-redirects.json",
+  "blogUrl": "https://moodpost.com.br/blog/",
+  "reserved": ["404", "rss.xml", "page", "pagina", "categoria", "tag", "feed", "index", "admin"],
+  "categories": [
+    { "id": "tendencias", "name": "Tendências" },
+    { "id": "novidades", "name": "Novidades" }
+  ]
+}
